@@ -1,4 +1,5 @@
-Deliverable Statment: This sprint we will be focused on exploring the options of MAAS that we have discovered in the first semester and first sprint of this semester. We will be deploying different types of Linux as well as exploring how to provision systems with scripts through MAAS
+Deliverable Statement: 
+This sprint we will be focused on exploring the options of MAAS that we have discovered in the first semester and the first sprint of this semester. We will be deploying different types of Linux as well as exploring how to provision systems with scripts through MAAS
 
 Objectives: 
 
