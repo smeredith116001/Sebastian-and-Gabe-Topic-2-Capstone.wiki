@@ -1,15 +1,17 @@
 Summary of accomplishments 
 
-I was able to get my ESXI environment to accept a MAAS image so that we could use it within my environment and I helped troubleshoot the issues we were having with putting ESXI on MAAS
+We were able to get the MAAS environment booted up into the ESXI environment as well we did a lot of research on how MAAS interacts with other versions of Linux 
 
+We have found through our research that MAAS has its limitations but with the specific types of OS's that it can run it does seem like a really strong program to use in this environment 
+ 
 Issues I encountered
 
-We had not too many issues with putting MAAS into EXSI it just was the other way around as well as Windows VMs that gave us the most trouble
+We found that MAAS is harder to work with in some cases and that it has a hard time with anything outside of Ubuntu and Linux if you don't have the custom image builder license 
 
 Skills acquired
 
-I learned some more ESXI-related skills as well we are learning what MAAS has the ability to do 
+I found a lot of knowledge related to MAAS interaction as well as how other software has certain physical and software requirements to be compatible
 
 Thoughts and Ideas
 
-We were able to MAAS into ESXI but the other parts of our sprint showed us that MAAS is limiting in some cases like Windows and ESXI. We decided that this was a good way to find out its capabilities as well we can now focus on trying to explore the Linux options to see if this program is mostly just meant for Linux and Ubuntu 
+We were able to find out a lot about the different forms of Linux and Ubuntu and seem to reconfirm our issues with Windows Deployments. We also had MAAS running now so if I am able to get that fully functioning within ESXI at least we know that will work similarly to how Vcenter works in ESXI 
