@@ -25,9 +25,12 @@ Unless you are creating a custom Ubuntu image, you must obtain an ISO image for 
 ### Creating RHEL9 Image
 Once you have installed all of the dependencies and obtained an ISO, navigate to the 'rhel9' folder withing the 'packer-maas' directory. Next run the command `make ISO='PATH-TO-ISO'` in which 'PATH-TO-ISO' is the name of the RHEL9 ISO image. This will make the .tar.gz image that will be uploaded to MAAS. 
 
+### Creating Custom Ubuntu Cloud Image
+This process is much the same as creating a RHEL image but there are just a couple different steps that you must take. First, enter the 'packer-maas/ubuntu' directory. Next run the command `sudo packer init ubuntu-cloudimg.pkr.hcl`
+
 ### Uploading Image to MAAS
 To do this, you must be logged into MAAS through your terminal window. If you already have your API key you can skip this step. First, to obtain your API key, run the command `sudo maas apikey --username=maasadmin > ~/api-key-file`. This will output your API key into the file 'api-key-file'. Next, run the command `maas login maasadmin http://localhost:5240/MAAS/api/2.0/ $(head -1 ~/api-key-file)`. You are now logged into maas. The last step before being able to upload your image is to obtain ownership on the .tar.gz image just created. To do this run the command `sudo chown USERNAME:USERNAME rhel9.tar.gz`. To upload your newly created image, run the following command `maas maasadmin boot-resources create name='rhel/9-custom' title='RHEL 9 CUSTOM' architecture='amd64/generic' filetype='tgz' content@=rhel9.tar.gz`. You can name this image to whatever best suits your needs by changing the 'title' field, and just a note, the 'content' field must point to the .tar.gz image just created. 
 
-### Creating Custom Ubuntu Cloud Image
+
 
 
