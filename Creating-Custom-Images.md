@@ -22,8 +22,8 @@ Currently, MAAS supports custom image creation for:
 
 Unless you are creating a custom Ubuntu image, you must obtain an ISO image for the OS you wish to create an image of. Once you obtain this image, it should be put into the appropriate packer-maas directory. For example, if you are creating a RHEL9 image, you would put the iso into `~/packer-maas/rhel9`
 
-### Creating RHEL9 Image
-Once you have installed all of the dependencies and obtained an ISO, navigate to the 'rhel9' folder withing the 'packer-maas' directory. Next run the command `make ISO='PATH-TO-ISO'` in which 'PATH-TO-ISO' is the name of the RHEL9 ISO image. This will make the .tar.gz image that will be uploaded to MAAS. 
+### Creating RHEL9 & Centos Image
+Once you have installed all of the dependencies and obtained an ISO, navigate to the 'rhel9' folder withing the 'packer-maas' directory. Next run the command `make ISO='PATH-TO-ISO'` in which 'PATH-TO-ISO' is the name of the RHEL9 ISO image. This will make the .tar.gz image that will be uploaded to MAAS. To make a Centos image, follow the same steps as making the RHEL9, obtain and ISO image of the Centos version you wish to make, and move that to the correct directory inside of the 'packer-maas'. Then just run the same commands as you did for the RHEL9 image and follow the section below for how to upload this image to MAAS. 
 
 ### Creating Custom Ubuntu Cloud Image
 This process is much the same as creating a RHEL image but there are just a couple different steps that you must take. First, enter the 'packer-maas/ubuntu' directory. Next run the command `sudo packer init ubuntu-cloudimg.pkr.hcl` to initialize this script. Next, to create the image that will be uploaded to MAAS, run the command `make custom-cloudimg.tar.gz`. You are able to create the image with a custom script that can be built to do whatever tasks you need, more information can be found in this README.md file: https://github.com/canonical/packer-maas/blob/main/ubuntu/README.md. To upload this image to MAAS, see the section below and modify the commands to fit with the ubuntu image. 
