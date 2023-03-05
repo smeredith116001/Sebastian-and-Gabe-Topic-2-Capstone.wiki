@@ -7,3 +7,5 @@ Canonical. “Packer-Maas/Vmware-Esxi at Main · Canonical/Packer-Maas.” GitHu
 “Packer: HashiCorp Developer.” Packer | HashiCorp Developer, https://developer.hashicorp.com/packer. 
 
 Canonical. “How to Customise Images.” MAAS, https://maas.io/docs/how-to-build-custom-images. 
+
+Canonical. “Commissioning Scripts Reference.” MAAS, https://maas.io/docs/commissioning-scripts-tech-reference. 
