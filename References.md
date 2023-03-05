@@ -5,3 +5,5 @@ Kilvlin, Tom. “How to Create an ESXI Image for Maas.” Gist, https://gist.git
 Canonical. “Packer-Maas/Vmware-Esxi at Main · Canonical/Packer-Maas.” GitHub, https://github.com/canonical/packer-maas/tree/main/vmware-esxi. 
 
 “Packer: HashiCorp Developer.” Packer | HashiCorp Developer, https://developer.hashicorp.com/packer. 
+
+Canonical. “How to Customise Images.” MAAS, https://maas.io/docs/how-to-build-custom-images. 
