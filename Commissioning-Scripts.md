@@ -8,7 +8,7 @@ This script downloads the required dependencies and subsequently runs the comman
 
 
 #### Gateway Connectivity: 38 seconds
-This test will ping the gateway of the commissioning machine by running the command `ping -c 10 -I <interface> <IP.ADDRESS>. The results can be seen in the screenshot below:
+This test will ping the gateway of the commissioning machine by running the command `ping -c 10 -I <interface> <IP.ADDRESS>`. The results can be seen in the screenshot below:
 ![Screenshot from 2023-03-03 10-51-32](https://user-images.githubusercontent.com/78443183/222967117-7f54450d-ba8d-4c3e-8d19-3f375861d1ec.png)
 
 
