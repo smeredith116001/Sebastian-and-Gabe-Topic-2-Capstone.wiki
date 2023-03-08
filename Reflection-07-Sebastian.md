@@ -1,10 +1,9 @@
 Summary of accomplishments
 
-We were able to find different versions of MAAS that would allow us to deploy different kinds of machines. We found that the price of it wasn't as bad as we were expecting and did documentation on how to install some different versions of OS
-
+We were able to clean up our documentation as well as complete some scripts to reset our Maas envoriment to what it needed to be after the break
 Issues I encountered
 
-We found that MAAS is harder to work with in some cases but not all. With the custom image builder there are a lot more options to explore but regardless it seems like it wasn't that easy to get every single option we were hoping it would come with
+We found that MAAS has some unforeseen bugs that can really mess with the system. It is a thorn for MAAS and although I hope they find a bug fix we have to consider it a possibility when looking at the value of MAAS
 
 Skills acquired
 
@@ -12,4 +11,4 @@ I brushed up on some documentation skills as that will be the most important and
 
 Thoughts and Ideas
 
-Now that we have a lot of different versions of MAAS os's going we want to explore fog as well as clean up a lot of the documentation before we move forward so that we can ensure we were through. As well I think that going over fog we can use different resources such as the lab that Devin provided us to get a better grasp of that program to make a better comparison 
+Now that we know everything is working soundly we want to tackle a few more subjects and then really focus on our Documentation so that we have a tangile document to understand if MAAS is a good replacement for FOG
