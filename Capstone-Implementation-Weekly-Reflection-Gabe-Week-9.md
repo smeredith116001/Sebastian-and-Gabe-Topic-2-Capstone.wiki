@@ -1,0 +1,1 @@
+For the entirety of week 9, I was away from my PC and was unable to do any work setting up and configuring the FOG server. Unfortunately, this means that I was unable to get any technical work done for the whole week. I did do some research on the DHCP configuration steps for FOG as it was a bit complicated as well as doing some research for FOG's imaging process. 
