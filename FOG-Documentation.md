@@ -65,3 +65,18 @@ We can now start imaging machines. First, set the machine you would like to imag
 
 ![image](https://user-images.githubusercontent.com/78443183/228589360-fc93e56e-0184-4486-91b6-b0171891ad5b.png)
 
+After this is completed, start the machine and you should see the following menu:  
+
+![image](https://user-images.githubusercontent.com/78443183/228590215-5919a361-bb2b-4c58-8f8c-c651f8f1c766.png)
+
+Select 'Perform Full Host Registration and Inventory'. You will be met with a number of questions, all of which we selected the default options for. Once that has been completed, you can power off the machine until the next step. Next, navigate to the web interface and select the 'Images' menu. Select 'Create New Image' and fill out the following page as needed. It should look similar to the screenshot below when completed:   
+
+![image](https://user-images.githubusercontent.com/78443183/228591206-d95a8956-51f4-4b5c-99d1-48c5b9c110ba.png)
+
+Once completed, select 'Add'. Now navigate to the 'Hosts' tab and select 'List all Hosts'. You should be able to see the machine that was just registered. Click on this machine and for the 'Host Image' option, add the image that you just created as can be seen below:  
+
+![image](https://user-images.githubusercontent.com/78443183/228591888-09648f4d-ce81-43f6-81cc-cad8628906c8.png)
+
+
+
+
