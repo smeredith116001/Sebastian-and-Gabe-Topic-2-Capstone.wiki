@@ -15,3 +15,53 @@ From here, you will be met with different installation options as can be seen be
 <img width="366" alt="fogoptions2" src="https://user-images.githubusercontent.com/78443183/226695821-fe624886-b25f-40d2-845d-5c1fc0809b73.PNG">
 
 Every FOG installation is different so we will not give recommendations on which options to choose, but we used the default for most of the options. From here, you will be met with text on the command line asking you to navigate to the web interface and press the enter key when the database is updated. To do this you must navigate to the FOG web interface and update the database by clicking 'Install/Update Now'. Once completed, you must return to the command line and press 'enter'. You are now ready to login to your web interface. The default username/password is 'fog/password'. 
+
+### Imaging a Machine
+
+Before imaging a machine, you must configure DHCP to point the PXE booting machines to the FOG server. This is normal done by configuring your router, however we did not have a router that we were able to configure so we did this by using dnsmasq. More information on this application can be found [here](https://thekelleys.org.uk/dnsmasq/doc.html). To configure this, download dnsmasq with the command `sudo apt install dnsmasq`. Next, navigate to the dnsmasq directory `cd /etc/dnsmasq` and create and open a file named 'ltsp.conf', `vi ltsp.conf`. Next, paste the following into the file:
+
+    #Don't function as a DNS server:
+    port=0
+
+    #Log lots of extra information about DHCP transactions.
+    log-dhcp
+
+    #Set the root directory for files available via FTP.
+    tftp-root=/tftpboot
+
+    #The boot filename, Server name, Server Ip Address
+    dhcp-boot=undionly.kpxe,,<fog_server_IP>
+
+    #Disable re-use of the DHCP servername and filename fields as extra
+    #option space. That's to avoid confusing some old or broken DHCP clients.
+    dhcp-no-override
+
+    #inspect the vendor class string and match the text to set the tag
+    dhcp-vendorclass=BIOS,PXEClient:Arch:00000
+    dhcp-vendorclass=UEFI32,PXEClient:Arch:00006
+    dhcp-vendorclass=UEFI,PXEClient:Arch:00007
+    dhcp-vendorclass=UEFI64,PXEClient:Arch:00009
+
+    #Set the boot file name based on the matching tag from the vendor class (above)
+    dhcp-boot=net:UEFI32,i386-efi/ipxe.efi,,<fog_server_IP>
+    dhcp-boot=net:UEFI,ipxe.efi,,<fog_server_IP>
+    dhcp-boot=net:UEFI64,ipxe.efi,,<fog_server_IP>
+
+    #PXE menu.  The first part is the text displayed to the user.  The second is the timeout, in seconds.
+    pxe-prompt="Booting FOG Client", 1
+
+    #The known types are x86PC, PC98, IA64_EFI, Alpha, Arc_x86,
+    #Intel_Lean_Client, IA32_EFI, BC_EFI, Xscale_EFI and X86-64_EFI
+    #This option is first and will be the default if there is no input from the user.
+    pxe-service=X86PC, "Boot to FOG", undionly.kpxe
+    pxe-service=X86-64_EFI, "Boot to FOG UEFI", ipxe.efi
+    pxe-service=BC_EFI, "Boot to FOG UEFI PXE-BC", ipxe.efi
+
+    dhcp-range=<fog_server_ip>,proxy`
+
+Replace all <fog_server_ip> fields with the IP address of your fog server. Once completed, save and exit that file and run the following commands: `systemctl restart dnsmasq.service` and `systemctl enable dnsmasq.service`. To ensure that everything is running you can run the command `systemctl status dnsmasq.service`. 
+
+We can now start imaging machines. First, set the machine you would like to image to boot over the network. To do this within VirtualBox, enter the system settings and navigate to the 'System' tab. Next, in the 'Boot Order' list, select 'Network' and move it to the top. Make sure the checkbox is ticked. It should like the screenshot that can be seen below:  
+
+![image](https://user-images.githubusercontent.com/78443183/228589360-fc93e56e-0184-4486-91b6-b0171891ad5b.png)
+
