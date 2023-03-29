@@ -77,6 +77,12 @@ Once completed, select 'Add'. Now navigate to the 'Hosts' tab and select 'List a
 
 ![image](https://user-images.githubusercontent.com/78443183/228591888-09648f4d-ce81-43f6-81cc-cad8628906c8.png)
 
+Once completed, select 'Update'. Return to the hosts menu, and under the 'Task' column, select yellow 'Capture' icon as can be seen below:
+
+![image](https://user-images.githubusercontent.com/78443183/228592434-2c9eee72-bd9c-40cf-b883-6969867ca686.png)
+
+Once selected, you will be met with a menu asking to confirm the task, select the 'Task' option. This has now created a task to capture an image of this host the next time that it is booted. Now all you have to do is start the machine and FOG will complete the rest of the imaging process. 
+
 
 
 
