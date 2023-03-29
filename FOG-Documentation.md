@@ -81,7 +81,11 @@ Once completed, select 'Update'. Return to the hosts menu, and under the 'Task' 
 
 ![image](https://user-images.githubusercontent.com/78443183/228592434-2c9eee72-bd9c-40cf-b883-6969867ca686.png)
 
-Once selected, you will be met with a menu asking to confirm the task, select the 'Task' option. This has now created a task to capture an image of this host the next time that it is booted. Now all you have to do is start the machine and FOG will complete the rest of the imaging process. 
+Once selected, you will be met with a menu asking to confirm the task, select the 'Task' option. This has now created a task to capture an image of this host the next time that it is booted. Now all you have to do is start the machine and FOG will complete the rest of the imaging process. You will know the imaging process is working if you are met with a screen that looks similar to this:
+
+
+<img width="459" alt="image capture 5" src="https://user-images.githubusercontent.com/78443183/228593461-ac051f89-3b27-425c-bf78-03472a6eb2b4.PNG">
+
 
 
 
