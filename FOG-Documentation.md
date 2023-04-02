@@ -87,6 +87,13 @@ Once selected, you will be met with a menu asking to confirm the task, select th
 <img width="459" alt="image capture 5" src="https://user-images.githubusercontent.com/78443183/228593461-ac051f89-3b27-425c-bf78-03472a6eb2b4.PNG">
 
 
+### Deploying Machines
 
+Throughout the rest of this process, this documentation will be based off the assumption that there is already a FOG server in place with machines imaged. First, in the FOG web interface, navigate to the 'Hosts' tab. Next, select the green arrow pointing down on the machine that you would like to deploy. Next, select the 'Task' button and your deploy task will be created. You should see a screen similar to the one below if the task was created successfully:     
+<img width="625" alt="deploy 2" src="https://user-images.githubusercontent.com/78443183/229369101-f4bff7bd-6b2b-43f0-808c-1a3198feae36.PNG">
 
+Next, pxe-boot a machine and you should see the machine interacting with the fog server. Part-clone will begin to deploy the machine and you will see a screen similar to the one below:
 
+<img width="510" alt="deploy 1" src="https://user-images.githubusercontent.com/78443183/229369212-7d0b1a9d-8f57-4d21-ab72-468f68897a91.PNG">
+
+Once finished, the machine will reboot and you will be met with the machine you wished to deploy. 
